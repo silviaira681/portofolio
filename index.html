@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV</title>
+<style>
+  :root{
+    --bg-side: #f2ded9;
+    --bg-main: #e8c9c1;
+    --header-band: #c68b83;
+    --accent-circle: #e2543f;
+    --text-dark: #6b3f38;
+    --text-body: #5a4038;
+    --white: #fdf8f6;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:#ddd;
+    display:flex;
+    justify-content:center;
+    padding:30px 10px;
+  }
+  .cv{
+    width:100%;
+    max-width:520px;
+    background:var(--bg-main);
+    display:flex;
+    min-height:720px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    position:relative;
+    overflow:hidden;
+  }
+  /* back arrow like the reference */
+  .back-btn{
+    position:absolute;
+    top:18px; left:18px;
+    width:34px; height:34px;
+    border-radius:50%;
+    background:var(--white);
+    display:flex;align-items:center;justify-content:center;
+    font-size:18px;
+    color:var(--text-dark);
+    z-index:5;
+  }
+
+  /* ===== SIDEBAR ===== */
+  .sidebar{
+    width:38%;
+    background:var(--bg-side);
+    padding:70px 18px 30px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+  }
+  .photo{
+    width:120px; height:120px;
+    border-radius:50%;
+    border:6px solid var(--accent-circle);
+    background:#fff;
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;
+    margin-bottom:18px;
+  }
+  .photo svg{ width:60%; height:60%; opacity:.55; }
+
+  .sidebar h2{
+    font-size:15px;
+    letter-spacing:1px;
+    color:var(--text-dark);
+    margin:18px 0 10px;
+  }
+  .sidebar .contact-item{
+    font-size:12.5px;
+    color:var(--text-body);
+    margin-bottom:6px;
+    word-break:break-word;
+  }
+
+  .divider{
+    width:60%;
+    height:1px;
+    background:rgba(107,63,56,0.25);
+    margin:20px 0;
+  }
+
+  .sidebar ul{
+    list-style:none;
+    text-align:left;
+    width:100%;
+  }
+  .sidebar ul li{
+    font-size:13px;
+    color:var(--text-body);
+    padding:5px 0 5px 16px;
+    position:relative;
+  }
+  .sidebar ul li::before{
+    content:"";
+    position:absolute;
+    left:0; top:50%;
+    transform:translateY(-50%);
+    width:6px; height:6px;
+    border-radius:50%;
+    background:var(--accent-circle);
+  }
+
+  /* ===== MAIN CONTENT ===== */
+  .main{
+    width:62%;
+    padding:70px 22px 30px 26px;
+  }
+  .name{
+    font-size:23px;
+    font-weight:800;
+    letter-spacing:0.5px;
+    color:var(--text-dark);
+    margin-bottom:26px;
+    line-height:1.25;
+  }
+  .section-title{
+    display:inline-block;
+    background:var(--header-band);
+    color:var(--white);
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:1px;
+    padding:6px 14px;
+    margin:16px 0 10px;
+  }
+  .section-title:first-of-type{ margin-top:0; }
+
+  .section-text{
+    font-size:12px;
+    line-height:1.55;
+    color:var(--text-body);
+  }
+
+  .edu-item{ margin-bottom:10px; }
+  .edu-item .school{
+    font-size:13px;
+    font-weight:700;
+    color:var(--text-dark);
+  }
+  .edu-item .major{
+    font-size:12px;
+    color:var(--text-body);
+  }
+
+  .skills-list{
+    padding-left:18px;
+    font-size:12px;
+    line-height:1.55;
+    color:var(--text-body);
+  }
+  .skills-list li{ margin-bottom:8px; }
+  .skills-list b{ color:var(--text-dark); }
+
+  @media (max-width: 480px){
+    .cv{ min-height:auto; }
+    .sidebar{ padding-top:60px; }
+    .main{ padding-top:60px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cv">
+  <div class="back-btn">&#8592;</div>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="photo">
+      <img src="./foto.jpg" alt="Foto profil" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+
+    <h2>KONTAK</h2>
+    <div class="contact-item">>08123456789</div>
+    <div class="contact-item">silviaira681@gmail.com</div>
+    <div class="contact-item">@silviaira</div>
+
+    <div class="divider"></div>
+
+    <h2>KEAHLIAN</h2>
+    <ul>
+      <li>Kerja sama</li>
+      <li>Manajemen waktu</li>
+      <li>Kepemimpinan</li>
+      <li>Komunikasi</li>
+    </ul>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <div class="name">SILVI AIRA AYU P</div>
+
+    <div class="section-title">PROFIL</div>
+    <p class="section-text">
+      Saya adalah seorang siswa yang bersekolah di SMK PGRI 2 PONOROGO dan mengambil keahlian RPL (REKAYASA PERANGKAT LUNAK)
+      Saya belajar mulai tahun ajaran 2024 - sekarang, dan saya juga pernah menjalani PKL atau Magang di KOTA SURABAYA.
+    </p>
+
+    <div class="section-title">PENDIDIKAN</div>
+    <div class="edu-item">
+      <div class="school"SMPN 1 BADEGAN (2021-2024)</div>
+    </div>
+    <div class="edu-item">
+      <div class="school">SMKS PGRI 2 PONOROGO (2024-SEKARANG)</div>
+      <div class="major">RPL</div>
+    </div>
+
+    <div class="section-title">KETERAMPILAN</div>
+    <ol class="skills-list">
+       <li><b>Keterampilan 1:</b> pernah membuat website perpustakaan.</li>
+      <li><b>Keterampilan 2:</b> menghosting.</li>
+      <li><b>Keterampilan 3:</b> memahami struktur HTML.</li>
+    </ol>
+  </div>
+</div>
+
+</body>
+</html>
